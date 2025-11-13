@@ -82,10 +82,6 @@ print(sorted_by_key)  # {'a': 1, 'b': 3, 'c': 2}
 sorted_by_value = dict(sorted(data.items(), key=lambda x: x[1]))
 print(sorted_by_value)  # {'a': 1, 'c': 2, 'b': 3}
 
-# Sort in descending order by value
-desc = dict(sorted(data.items(), key=lambda x: x[1], reverse=True))
-print(desc)  # {'b': 3, 'c': 2, 'a': 1}
-
 3. String in Python
 
 A string is a sequence of Unicode characters enclosed in quotes (' ' or " ").
